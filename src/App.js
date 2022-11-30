@@ -14,7 +14,7 @@ function App() {
               <Home />
             </Route>
             <Route path="/create">
-              <Home />
+              <Create />
             </Route>
           </Switch>
         </div>
